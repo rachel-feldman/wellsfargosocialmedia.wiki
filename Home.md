@@ -9,10 +9,10 @@ My name is Rachel Feldman and I am an Arts Management major, Data Science minor.
 ##The Competition##
 Dialogues on social media can provide tremendous insight into the behaviors, desires, pains, and thoughts of consumers. We'd like your help in developing a repeatable process that identifies, classifies, and extracts the underlying drivers of consumer financial conversations and comments in social media data. 
 
-##PREPARING THE DATA##
+##Preparing the Data##
 In order to pull useful information from the data given, we but the dataset in R studio.  We mined the tweets and posts through R Studio, getting rid of blank spaces, messages that did not tag a particular bank.  Additionally, we spell checked the information.  
 
-##APPROACH AND METHODOLOGY##
+##Aproach and Methodology##
 Deliverable A - Describe your Approach and Methodology. Include a visual representation of your analytic process flow. 
 Once we prepared the tweets and posts for analysis, we used an agile methodology so we could test small amounts of data at a time to quicken the process, that would be representative of things we could get when testing the entire data set.  
 An agile methodology was chosen so the many questions could be answered and so methods could be repeated and compared for each bank. Through a process, we tested 1000 random samples of the entire data set and then 1000 random samples of only bank A to compare and contrast differences.
@@ -20,9 +20,9 @@ Below, find a graphical representation of the analytic and developmental approac
 The team indexed each bank to then replicate the tests: positive and negative as well as word frequency. 
 The results were then tested against the results as a whole.
 
-![Method](http://imgur.com/gallery/XI5Eh29)
+![Method](http://imgur.com/XI5Eh29)
 
-Our methodology mirrors the first three steps of the DIKW pyramid.  The pyramid shows data at the bottom, then information, knowledge, and wisdom.  With our approach, we are converting the data into informations that means something.  With insights, comparing, and classification methods, we hope to convert the information into knowledge.  This knowledge we hope will be able to predict and make assumptions about the differnt banks and if supported for a time, later be converted to wisdom.  
+Our methodology mirrors the first three steps of the DIKW pyramid.  The pyramid shows data at the bottom, then information, knowledge, and wisdom.  With our approach, we are converting the data into information that means something.  With insights, comparing, and classification methods, we hope to convert the information into knowledge.  This knowledge we hope will be able to predict and make assumptions about the different banks and if supported for a time, later be converted to wisdom.  
 
 ![DIKW Pyramid](http://www.allthingy.com/wp-content/uploads/2014/07/Wisdom-Knowledge-Information-Data-Pyramid15.png)
 
@@ -51,7 +51,7 @@ In approaching the data, our team took these numbers slightly into consideration
 
 
 
-##SOCIAL CONVERSATION STARTERS##
+##Social Conversation Starters##
 Deliverable B - Discuss the data and its relationship to social conversation drivers. 
 To find the social conversation drivers, we started to index the data.  First we did this by positive vs. negative.  We then asked the questions of what started the conversation and what variables, from the given data, connect.
 Questions that connect to this were is there a correlation between positive/ negative remarks on different days of the week or times of the month?  Is there a different sort of sentiment on twitter compared to facebook?
@@ -59,7 +59,7 @@ If given additional information, more questions that could be answered are is lo
 After answering these questions for a specific bank and finding numbers, comparing these to the overall internet averages would be beneficial to see where the banking world falls in social conversation compared to other industries. 
 
 
-##CODE##
+##Code##
 
 
 ```R
@@ -278,7 +278,7 @@ rect.hclust(fit, k = 6)
 
 ##############
 ```
-##TOPICS DISCUSSED##
+##Topics Discussed##
 Looking at the positive and negative posts separately, the three main topics discussed were customer service, fees and ATM.
 Customer Service
 * Positive tones: Customer service assisted user with information about fees
@@ -309,7 +309,7 @@ Fees
 * Too many fees withdrawing money at ATMs 
 
 
-##INSIGHTS##
+##Insights##
 
 ###Classification to find comments of substance. ###
 We started creating a code that would classify the tweets and posts into spam or real.  We did this for the positive and negative posts separately to see the differences and similarities between what can be responded to, both on social media, as well as from a business stand-point.  In doing so, and testing on parts of the data, we created two decision trees that showed what kew words (aside from names, twitter handle, and the bank name)  
@@ -347,7 +347,7 @@ Through the top topics for Bank C, it is evident that their connections are the 
 Bank D shows a high connection to the community around them.  Whether it is Bank D that exists in another form other than the bank, it seems that bank D sponsors many things. 
 
 
-##CONCLUSION##
+##Conclusion##
 Social Media is not only a place to talk to friends or a marketing ploy.  It is a place where our society continues.  Thus, it is important to understand its importance and what people on it are saying about companies.  Through this analysis we have seen many things.  It is probable that all banks have a range of polarity in sentiment.  This report shows suggestions in how it can be analyzed in the future:
 * While going through tweets and posts declaring their relevancy to be able to use classification in the future
 * Seeing the top topics discussed using word frequency
