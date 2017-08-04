@@ -4,7 +4,7 @@ Welcome to the wellsfargosocialmedia wiki!
 ###BY RACHEL FELDMAN, JENIFFER SOTO-PEREZ, AND CASEY SALVADOR###
 
 ##About Me##
-My name is Rachel Feldman and I am an Arts Management major, Data Science minor.  I concentrate on creating and imagining audience experiences of the highest caliber in the arts and online.  This project was a part of Dr. Paul Anderson's Data 101 class.  For questions or comments email me at feldmanrm@g.cofc.edu
+Rachel Feldman is a data story tell.  She concentrate on creating and imagining audience experiences of the highest caliber in the arts and online.    For questions or comments email me at rachelfeldman27@gmail.com.
 
 ##The Competition##
 Dialogues on social media can provide tremendous insight into the behaviors, desires, pains, and thoughts of consumers. We'd like your help in developing a repeatable process that identifies, classifies, and extracts the underlying drivers of consumer financial conversations and comments in social media data. 
@@ -12,7 +12,7 @@ Dialogues on social media can provide tremendous insight into the behaviors, des
 ##Preparing the Data##
 In order to pull useful information from the data given, we but the dataset in R studio.  We mined the tweets and posts through R Studio, getting rid of blank spaces, messages that did not tag a particular bank.  Additionally, we spell checked the information.  
 
-##Aproach and Methodology##
+##Approach and Methodology##
 Deliverable A - Describe your Approach and Methodology. Include a visual representation of your analytic process flow. 
 Once we prepared the tweets and posts for analysis, we used an agile methodology so we could test small amounts of data at a time to quicken the process, that would be representative of things we could get when testing the entire data set.  
 An agile methodology was chosen so the many questions could be answered and so methods could be repeated and compared for each bank. Through a process, we tested 1000 random samples of the entire data set and then 1000 random samples of only bank A to compare and contrast differences.
@@ -37,7 +37,7 @@ We then looked at the top banks facebook likes.  While we did not have the speci
 
 Comparing these numpers to the above graph, it is evident that each bank may be going in different directions of how much engagement they are aiming toward. While Bank of America may have a low engagement of .28% and .11%, according to this graph pages like Citigroup and JPMorgan will have a higher engagement of .94% and .65% 
 
-Next, Social Balkers published these graphs to show where different industris compare to eachother. In post engagement and post interaction.
+Next, Social Balkers published these graphs to show where different industries compare to each other. In post engagement and post interaction.
 
 ![](http://www.socialbakers.com//storage/www/2014-mar/finding-er-2.png)
 
@@ -54,8 +54,8 @@ In approaching the data, our team took these numbers slightly into consideration
 ##Social Conversation Starters##
 Deliverable B - Discuss the data and its relationship to social conversation drivers. 
 To find the social conversation drivers, we started to index the data.  First we did this by positive vs. negative.  We then asked the questions of what started the conversation and what variables, from the given data, connect.
-Questions that connect to this were is there a correlation between positive/ negative remarks on different days of the week or times of the month?  Is there a different sort of sentiment on twitter compared to facebook?
-If given additional information, more questions that could be answered are is location a factor in and of these posts? Can we geolocate, through social media, a branch that is doing really well vs poorly? Does location drive a certain feeling toward one bank or another?  Another group of questions that could be answered with additional information is time and if Time is a factor for overall sentiment, topic, or substance.  Finally, an interesting factor into all of these questions would be looking at the ages of the different posters and seeing if there is any correction between age, sentiment, topic, substance, location, and time of day.
+Questions that connect to this were is there a correlation between positive/ negative remarks on different days of the week or times of the month?  Is there a different sort of sentiment on twitter compared to Facebook?
+If given additional information, more questions that could be answered are is location a factor in and of these posts? Can we geo-locate, through social media, a branch that is doing really well vs poorly? Does location drive a certain feeling toward one bank or another?  Another group of questions that could be answered with additional information is time and if Time is a factor for overall sentiment, topic, or substance.  Finally, an interesting factor into all of these questions would be looking at the ages of the different posters and seeing if there is any correction between age, sentiment, topic, substance, location, and time of day.
 After answering these questions for a specific bank and finding numbers, comparing these to the overall internet averages would be beneficial to see where the banking world falls in social conversation compared to other industries. 
 
 
